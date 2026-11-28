@@ -1,0 +1,17 @@
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local database and runtime files
+data/*.db
+data/*.lock
+logs/
+*.log
+
+# Secrets
+.env
+.env.*
+!.env.example
